@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>survey form</title>
+  <link rel="stylesheet"href="styles.css">
+</head>
+<body>
+  <div class="container">
+  <h1 id="title">FreeCodeCamp survey form</form></h1>
+  <p id="description">Thank you for taking the time to help us improve the platform</p>
+  
+  <form id="survey form">
+    <!-- Name -->
+    <label for="name">Name :</label>
+    <input type="text"id="name"placeholder="Enter your name" required/>
+    <!--email-->
+    <label for="email">E-mail :</label>
+    <input type="text"id="email"placeholder="Enter your email" required/>
+    <!--Age-->
+    <label for="age">Age :</label>
+    <input type="number"age"placeholder="Enter your age" min="10"max="60" required/>
+    <!--role-->
+    <label for="role">Which option best describes your current role?</label>
+    <select id="role" required>
+      <option disabled selected>Current role</option>
+      <option>Full Time Job </option>
+      <option>Student </option>
+      <option>Full Time Learner</option>
+      <option>Prefered Not To Say </option>
+      <option>Other</option>
+         </select>
+         <!--recommendattion-->
+         <p>Would you recommend freeCodeCamp to a friend?</p>
+         <label><input type="radio" name="recommend"value=definitely> Definitely</label>
+         <label><input type="radio" name="recommend"value="may be">May be</label>
+         <label><input type="radio" name="recommend"value="not sure">Not sure</label>
+
+        
+         <!--submit-->
+         <button type="submit" id="submit">Submit</button>
+
+  </form>      
+  </div> 
+</body>
+</html>
